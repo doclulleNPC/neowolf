@@ -1,0 +1,28 @@
+# neowolf ADPCM-A sound effects (Wolfenstein 3D digitized sounds).
+# Extracted from VSWAP.WL1 by convert/sound.py and resampled to 18.5 kHz.
+# vromtool.py packs these into the VROM and emits assets/samples.inc with
+# the <NAME>_START/STOP_{LSB,MSB} offsets used by user_commands.s.
+- adpcm_a:
+    name: gunshot
+    uri: file://assets/sfx/gunshot.wav
+- adpcm_a:
+    name: machinegun
+    uri: file://assets/sfx/machinegun.wav
+- adpcm_a:
+    name: alert
+    uri: file://assets/sfx/alert.wav
+- adpcm_a:
+    name: dogbark
+    uri: file://assets/sfx/dogbark.wav
+- adpcm_a:
+    name: death1
+    uri: file://assets/sfx/death1.wav
+- adpcm_a:
+    name: death2
+    uri: file://assets/sfx/death2.wav
+- adpcm_a:
+    name: door
+    uri: file://assets/sfx/door.wav
+- adpcm_a:
+    name: pickup
+    uri: file://assets/sfx/pickup.wav
